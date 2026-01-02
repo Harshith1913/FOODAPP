@@ -1,0 +1,160 @@
+@charset "UTF-8";
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	background-color: #181717;
+	color: #333;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+	background-color: #111;
+	color: white;
+	padding: 15px 40px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.logo {
+	font-size: 26px;
+	font-weight: bold;
+	color: rgb(227, 24, 24);
+}
+
+.nav-links a {
+	color: white;
+	text-decoration: none;
+	margin: 0 15px;
+	font-size: 16px;
+	transition: color 0.3s;
+}
+
+.nav-links a:hover {
+	color: #ff3b3b;
+}
+
+.nav-actions a {
+	text-decoration: none;
+	margin-left: 15px;
+	padding: 8px 16px;
+	border-radius: 20px;
+	font-size: 14px;
+}
+
+.login {
+	color: white;
+	border: 1px solid #ff3b3b;
+}
+
+.signup {
+	background-color: #ff3b3b;
+	color: white;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+	padding: 30px 40px;
+	font-size: 28px;
+	color: rgb(227, 24, 24);
+	font-weight: bold;
+}
+
+/* ===== RESTAURANT GRID ===== */
+.restaurant-grid {
+	padding: 0 40px 40px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 25px;
+}
+
+/* ===== RESTAURANT CARD ===== */
+.restaurant-card {
+	background-color: white;
+	border-radius: 15px;
+	overflow: hidden;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+	transition: transform 0.3s, box-shadow 0.3s;
+	cursor: pointer;
+}
+
+.restaurant-card:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-card img {
+	width: 100%;
+	height: 170px;
+	object-fit: cover;
+}
+
+.card-content {
+	padding: 15px;
+}
+
+.restaurant-name {
+	font-size: 18px;
+	font-weight: bold;
+	margin-bottom: 5px;
+}
+
+.cuisine {
+	font-size: 14px;
+	color: #777;
+	margin-bottom: 8px;
+}
+
+.address {
+	font-size: 13px;
+	color: #555;
+	margin-bottom: 10px;
+}
+
+.card-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 10px;
+}
+
+.rating {
+	background-color: #28a745;
+	color: white;
+	padding: 4px 8px;
+	border-radius: 6px;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+.delivery-time {
+	font-size: 13px;
+	color: #444;
+	font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media ( max-width : 768px) {
+	.navbar {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+	.nav-links {
+		margin-top: 10px;
+	}
+	.page-title {
+		padding: 20px;
+	}
+	.restaurant-grid {
+		padding: 0 20px 30px;
+	}
+}
